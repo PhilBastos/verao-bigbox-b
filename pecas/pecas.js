@@ -9,8 +9,6 @@ const CAT = { frutas: ['melancia', 'abacaxi', 'manga', 'coco'], churrasco: ['con
 
 export { img };
 export function boia(o, cls = '', d) {
-  if (o.preco == null)                       // versão sem preços (portfólio): a boia fica, só com a palavra
-    return `<div class="boia ${cls}"${d ? ` style="--d:${d}px"` : ''}><div class="miolo"><span class="selo-boia">Oferta</span></div></div>`;
   const p = produtos[o.p], [i, c] = o.preco.toFixed(2).split('.');
   const k = { 1: .3, 2: .25, 3: .2 }[i.length];
   const de = o.de ? `<span class="de">de <s>R$ ${o.de.toFixed(2).replace('.', ',')}</s> por</span>` : '';

@@ -29,7 +29,6 @@
 .boia .miolo { position: absolute; inset: 19%; border-radius: 50%; background: var(--espuma); z-index: 1;
   box-shadow: inset 0 calc(var(--d) * .025) calc(var(--d) * .05) rgba(40, 0, 20, .22);
   display: flex; flex-direction: column; align-items: center; justify-content: center; color: var(--roxo); line-height: 1; }
-.boia .selo-boia { font-weight: 900; font-size: calc(var(--d) * .14); letter-spacing: -.03em; }
 .boia .rs { font-weight: 700; font-size: max(20px, calc(var(--d) * .07)); letter-spacing: .02em; }
 .boia .valor { display: flex; align-items: flex-start; font-weight: 900; letter-spacing: -.04em; }
 .boia .int { font-size: calc(var(--d) * var(--k, .3)); line-height: .9; }

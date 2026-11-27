@@ -29,13 +29,12 @@ export function tabloide(root, { semana = 1, aoTrocar } = {}) {
     }
     atual = s;                                                         // …e as novas sobem
     grade.innerHTML = s.ofertas.map(cartao).join('');
-    rodape.textContent = legal(s) + (s.ofertas.some(o => produtos[o.p].alcool) ? ' ' + alcool : '') + ' Produtos ilustrativos.';
+    rodape.textContent = legal(s) + (s.ofertas.some(o => produtos[o.p].alcool) ? ' ' + alcool : '') + ' Produtos e preços ilustrativos.';
     aoTrocar?.(s);
   }
   grade.addEventListener('click', e => {
     const c = e.target.closest('.oferta'); if (!c) return;
     const on = c.getAttribute('aria-pressed') !== 'true', o = atual.ofertas.find(o => o.p === c.dataset.p);
-    if (o.preco == null) return;               // sem preço não há oferta relâmpago
     c.querySelector('.boia').outerHTML = boia(on ? { ...o, de: o.preco, preco: relampago(o.preco) } : o);
     c.setAttribute('aria-pressed', on);
   });
